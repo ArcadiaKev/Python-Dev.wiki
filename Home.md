@@ -1,5 +1,5 @@
 # Interfaces gráficas con Tkinter en Python.
 Una de tantas formas de hacer interfaces para ordenadores.
-### Ligera introducción:
+### Ligera introducción
 Tkinter por su abreviación a Tool Kit Interface, es una librería que nos permite crear interfaces gráficas con el lenguaje de Python.
 Ha abierto un debate (por lo menos interno entre mis colegas) de si es una alternativa para desarrollar UI (User Interface). Ya que requiere usar varias líneas de código para su funcionamiento. Sin embargo, es interesante saber como hacer toda una ventana.
